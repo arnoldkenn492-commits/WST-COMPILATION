@@ -1,0 +1,382 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Digital Lab Archive</title><meta name="description" content="A Web Systems and Technologies academic compilation: weekly activities, case studies, portfolio and TechXP.">
+<style>:root{--ink:#1b1b1d;--paper:#f3efe8;--or:#ff6a1a;--gr:#8a867f;--ln:#d6cfc2;--mono:ui-monospace,Consolas,"Courier New",monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--serif);display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+a{color:inherit}.mono,.tag,.st,.sys,nav,.burger,.pend,.ln,th{font-family:var(--mono)}
+.rail{position:sticky;top:0;height:100vh;background:var(--ink);color:var(--paper);padding:26px 24px;display:flex;flex-direction:column;gap:30px;font-family:var(--mono);z-index:5}
+.brand{text-decoration:none;display:flex;gap:12px;align-items:flex-start}.brand b{background:var(--or);color:var(--ink);padding:6px 8px;font-size:18px}.brand span{font-size:11px;line-height:1.5;color:#b9b3a6}
+.rail nav a{position:relative;display:flex;gap:12px;padding:9px 0;border-bottom:1px solid #34343a;text-decoration:none;color:#cfc9bd;font-size:13px;transition:padding .2s,color .2s}
+.rail nav i{font-style:normal;color:var(--gr)}.rail nav a:hover{padding-left:10px;color:var(--or)}
+.rail nav a.on{color:var(--or)}.rail nav a.on::before{content:"";position:absolute;left:-24px;top:0;bottom:0;width:4px;background:var(--or)}
+.sys{margin:auto 0 0;font-size:11px;color:var(--gr);line-height:1.8}.sys em{color:var(--or);font-style:normal}.burger{display:none}
+main{background-image:linear-gradient(rgba(27,27,29,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(27,27,29,.06) 1px,transparent 1px);background-size:48px 48px;min-width:0}
+.wrap{padding:56px clamp(20px,5vw,80px)}
+.tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gr);margin:0 0 14px}.tag b{color:var(--or)}
+h1{font-size:clamp(2.6rem,7vw,6rem);line-height:.98;letter-spacing:-.035em;margin:0 0 24px;font-weight:700}h1 em{color:var(--or);font-style:normal}
+h2{font-size:clamp(1.6rem,3vw,2.4rem);margin:0 0 18px;letter-spacing:-.02em}h3{margin:0 0 6px}
+.lead{font-size:1.25rem;max-width:44ch}.pend,.ph{color:var(--gr)}.ph{border:1px dashed var(--gr);padding:40px 16px;font:13px var(--mono);text-align:center;background:rgba(255,255,255,.4)}
+img{max-width:100%;height:auto;display:block;border:1px solid var(--ink)}
+.ln{color:var(--or);text-decoration:none;border-bottom:1px solid transparent;font-size:14px}.ln:hover{border-color:var(--or)}
+.st{font-size:11px;text-transform:uppercase;border:1px solid;padding:2px 7px;white-space:nowrap}
+.st.done{background:var(--or);border-color:var(--or);color:#fff}.st.in_progress{color:var(--or);border-color:var(--or)}.st.placeholder{color:var(--gr);border-style:dashed}
+.term{position:relative;border:1px solid var(--ink);background:var(--ink);color:#e9e3d6;padding:22px;font:13px/1.8 var(--mono);max-width:520px;margin-top:30px}
+.term::before,.term::after{content:"+";position:absolute;color:var(--or);font-size:20px}.term::before{top:-14px;left:-8px}.term::after{bottom:-14px;right:-8px}.term b{color:var(--or)}
+.ov{margin-top:56px;border-top:2px solid var(--ink)}.ov div{display:grid;grid-template-columns:90px 1fr auto;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--ink)}
+.ov strong{font:700 3rem/1 var(--serif);color:var(--or)}.ov small{font:12px var(--mono);color:var(--gr);text-align:right}
+.tl{border-top:2px solid var(--ink)}.row{display:grid;grid-template-columns:86px 1fr auto;gap:18px;padding:18px 12px;border-bottom:1px solid var(--ink);text-decoration:none;transition:background .2s,color .2s,padding .2s}
+a.row:hover{background:var(--ink);color:var(--paper);padding-left:22px}.row .n{font:700 1.5rem var(--mono);color:var(--or)}.row small{font:12px var(--mono);color:var(--gr);display:block}
+.sub{padding:0 0 12px 104px;border-bottom:1px solid var(--ink);margin-top:-4px}.sub a{display:block;font:13px var(--mono);padding:3px 0;color:var(--gr);text-decoration:none}.sub a:hover{color:var(--or)}
+.pf{border:2px solid var(--ink);background:var(--paper);padding:26px;position:relative;text-decoration:none;display:block;transition:transform .2s,box-shadow .2s}.pf:hover{transform:translate(-4px,-4px);box-shadow:6px 6px 0 var(--or)}
+.pf .num{font:700 4rem/1 var(--serif);color:var(--or)}.f1{display:grid;grid-template-columns:auto 1fr;gap:30px;background:var(--ink);color:var(--paper);margin-bottom:28px}.f1 .num{font-size:9rem}
+.pair{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;margin-bottom:28px}.pair .pf:nth-child(2){margin-top:46px}
+.ledger .pf{display:grid;grid-template-columns:80px 1fr auto;gap:18px;align-items:center;border-width:0 0 1px;padding:18px 6px}.ledger .pf:hover{box-shadow:none;transform:none;background:var(--ink);color:var(--paper)}
+.ledger .num{font-size:2.4rem}.badge{font:11px var(--mono);border:1px solid var(--or);color:var(--or);padding:2px 7px;text-transform:uppercase}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin:36px 0}.ls{padding-left:20px}.ls li{margin:4px 0}
+.chips span{display:inline-block;font:13px var(--mono);border:1px solid var(--ink);padding:3px 10px;margin:0 6px 8px 0}.chips span:hover{background:var(--or);border-color:var(--or)}
+.photo{position:relative;max-width:300px}.photo::before{content:"";position:absolute;inset:-10px 10px 10px -10px;border:2px solid var(--or);z-index:-1}
+.quote{font-size:clamp(1.5rem,3.5vw,2.8rem);line-height:1.15;border-left:6px solid var(--or);padding-left:20px;margin:24px 0;max-width:24ch}
+.dir{width:100%;border-collapse:collapse;font-size:15px}.dir th,.dir td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--ink);vertical-align:top}.dir th{font-size:11px;text-transform:uppercase;color:var(--gr)}
+.box{border:1px solid var(--ink);padding:20px;background:rgba(255,255,255,.55);margin-top:30px}.box ol{padding-left:20px}
+.nav2{display:flex;justify-content:space-between;margin-top:36px;font:14px var(--mono)}
+.foot{background:var(--ink);color:var(--paper);padding:56px clamp(20px,5vw,80px);margin-top:80px;border-top:6px solid var(--or)}
+.sig{font-size:clamp(2rem,6vw,5rem);line-height:1;letter-spacing:-.03em;margin:6px 0 16px}.foot .mono{font-size:13px;color:#cfc9bd}.dim{color:var(--gr)!important}
+.flinks a{margin-right:20px;text-decoration:none;display:inline-block}.flinks a:hover{color:var(--or)}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.js .rv.in{opacity:1;transform:none}
+form.f label{display:block;font:12px var(--mono);text-transform:uppercase;margin:14px 0 4px}form.f input,form.f textarea,form.f select{width:100%;padding:9px;border:1px solid var(--ink);background:#fff;font:15px var(--mono)}form.f textarea{min-height:90px}
+button,.btn{font:13px var(--mono);background:var(--or);color:var(--ink);border:1px solid var(--ink);padding:9px 16px;cursor:pointer;text-transform:uppercase;text-decoration:none;display:inline-block}button.dg{background:#fff}
+.err{background:#ffe3d6;border:1px solid var(--or);padding:10px;font:13px var(--mono);margin:10px 0}.ok{background:#e4f3dc;border:1px solid #5a8a3c;padding:10px;font:13px var(--mono)}
+.adm{display:block}.adm .tabs a{font:13px var(--mono);margin-right:14px}
+@media(max-width:860px){body{display:block}.rail{height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:12px 16px;gap:8px}
+.rail nav{display:none;width:100%}.rail nav.open{display:block}.rail nav a.on::before{left:-16px}.sys{display:none}.burger{display:block;background:none;color:var(--paper);border-color:var(--gr)}
+.f1,.pair,.split{grid-template-columns:1fr}.f1 .num{font-size:5rem}.pair .pf:nth-child(2){margin-top:0}.row{grid-template-columns:56px 1fr}.row>:last-child{grid-column:2}.sub{padding-left:16px}.ledger .pf{grid-template-columns:50px 1fr}.ov div{grid-template-columns:60px 1fr}.ov small{grid-column:2;text-align:left}.dir{display:block;overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+.rail,.foot,.term,.f1{background:#1b1b1d;color:#f3efe8}.f1 .tag{color:#b9b3a6}.rail a{cursor:pointer}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#151516;--ink:#ece7dc;--ln:#34343a;--gr:#9a958a}
+.rail,.foot,.term,.f1{background:#0b0b0c;color:#ece7dc}main{background-image:linear-gradient(rgba(236,231,220,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(236,231,220,.06) 1px,transparent 1px)}
+.ph{background:rgba(0,0,0,.25)}.box{background:rgba(255,255,255,.04)}.btn,button{color:#151516}a.row:hover,.ledger .pf:hover{background:#0b0b0c;color:#ece7dc}}
+</style></head><body>
+<header class="rail"><a class="brand" href="#/"><b>DLA</b><span>The Digital Lab Archive<br>SYS/WST · v1.0</span></a>
+<button class="burger" aria-expanded="false" aria-controls="menu">MENU ▾</button><nav id="menu" aria-label="Main"></nav>
+<p class="sys">STATUS <em>● ONLINE</em><br>HOST github.pages</p></header>
+<main><div id="view"></div><footer class="foot" id="foot"></footer></main>
+<script>// EDIT THIS FILE to update the whole site. Status: placeholder | in_progress | done.
+// Evidence images: put files in /images and write just the file name, e.g. "week03.png".
+// Dates use YYYY-MM-DD. URLs must start with https://
+window.DLA={
+ "profile": {
+  "name": "[Your Full Name]",
+  "course": "[Course / Program]",
+  "year": "[Year level]",
+  "tagline": "[One-line introduction pending]",
+  "about": "[About me pending]",
+  "skills": [
+   "[Skills pending]"
+  ],
+  "languages": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "PHP",
+   "SQL"
+  ],
+  "tools": [
+   "XAMPP",
+   "VS Code",
+   "Git"
+  ],
+  "accomplishments": [
+   "[Accomplishments pending]"
+  ],
+  "photo": "",
+  "github": "",
+  "email": "",
+  "linkedin": "",
+  "facebook": ""
+ },
+ "weeks": [
+  {
+   "n": 1,
+   "title": "[Placeholder] Week 01 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": [
+    {
+     "id": "1-1",
+     "title": "[Placeholder] Activity title pending",
+     "description": "[Description pending]",
+     "status": "placeholder",
+     "repo": "",
+     "evidence": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "[Placeholder] Week 02 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 3,
+   "title": "[Placeholder] Week 03 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 4,
+   "title": "[Placeholder] Week 04 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 5,
+   "title": "[Placeholder] Week 05 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 6,
+   "title": "[Placeholder] Week 06 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 7,
+   "title": "[Placeholder] Week 07 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 8,
+   "title": "[Placeholder] Week 08 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 9,
+   "title": "[Placeholder] Week 09 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 10,
+   "title": "[Placeholder] Week 10 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 11,
+   "title": "[Placeholder] Week 11 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 12,
+   "title": "[Placeholder] Week 12 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 13,
+   "title": "[Placeholder] Week 13 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 14,
+   "title": "[Placeholder] Week 14 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 15,
+   "title": "[Placeholder] Week 15 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 16,
+   "title": "[Placeholder] Week 16 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 17,
+   "title": "[Placeholder] Week 17 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  },
+  {
+   "n": 18,
+   "title": "[Placeholder] Week 18 title pending",
+   "status": "placeholder",
+   "summary": "",
+   "activities": []
+  }
+ ],
+ "projects": [
+  {
+   "num": 1,
+   "title": "[Placeholder] Case Study 01",
+   "overview": "[Overview pending]",
+   "problem": "[Problem statement pending]",
+   "objectives": [
+    "[Objectives pending]"
+   ],
+   "technologies": [
+    "[Technologies pending]"
+   ],
+   "features": [
+    "[Features pending]"
+   ],
+   "docs": "",
+   "repoName": "case-study-01",
+   "repoUrl": "",
+   "screenshot": ""
+  },
+  {
+   "num": 2,
+   "title": "[Placeholder] Case Study 02",
+   "overview": "[Overview pending]",
+   "problem": "[Problem statement pending]",
+   "objectives": [
+    "[Objectives pending]"
+   ],
+   "technologies": [
+    "[Technologies pending]"
+   ],
+   "features": [
+    "[Features pending]"
+   ],
+   "docs": "",
+   "repoName": "case-study-02",
+   "repoUrl": "",
+   "screenshot": ""
+  },
+  {
+   "num": 3,
+   "title": "[Placeholder] Case Study 03",
+   "overview": "[Overview pending]",
+   "problem": "[Problem statement pending]",
+   "objectives": [
+    "[Objectives pending]"
+   ],
+   "technologies": [
+    "[Technologies pending]"
+   ],
+   "features": [
+    "[Features pending]"
+   ],
+   "docs": "",
+   "repoName": "case-study-03",
+   "repoUrl": "",
+   "screenshot": ""
+  },
+  {
+   "num": 4,
+   "title": "[Placeholder] Case Study 04",
+   "overview": "[Overview pending]",
+   "problem": "[Problem statement pending]",
+   "objectives": [
+    "[Objectives pending]"
+   ],
+   "technologies": [
+    "[Technologies pending]"
+   ],
+   "features": [
+    "[Features pending]"
+   ],
+   "docs": "",
+   "repoName": "case-study-04",
+   "repoUrl": "",
+   "screenshot": ""
+  },
+  {
+   "num": 5,
+   "title": "[Placeholder] Case Study 05",
+   "overview": "[Overview pending]",
+   "problem": "[Problem statement pending]",
+   "objectives": [
+    "[Objectives pending]"
+   ],
+   "technologies": [
+    "[Technologies pending]"
+   ],
+   "features": [
+    "[Features pending]"
+   ],
+   "docs": "",
+   "repoName": "case-study-05",
+   "repoUrl": "",
+   "screenshot": ""
+  }
+ ],
+ "techxp": [
+  {
+   "title": "[Placeholder] TechXP entry",
+   "date": "",
+   "kind": "activity",
+   "description": "[Description pending]",
+   "evidence": "",
+   "link": ""
+  }
+ ]
+};
+</script><script>(function(){
+var D=window.DLA,P=D.profile,V=document.getElementById('view');
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function url(u){return /^https?:\/\//i.test(u||'')?u:''}
+function ext(u,l){u=url(u);return u?'<a class="ln" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(l||'Open')+' ↗</a>':'<span class="pend">URL pending</span>'}
+function pic(f,a){return f&&/^[\w\-.\/]+$/.test(f)&&f.indexOf('..')<0?'<img src="images/'+esc(f)+'" alt="'+esc(a)+'" loading="lazy">':'<div class="ph">[ placeholder: no evidence added yet ]</div>'}
+function ul(a){return '<ul class="ls">'+(a||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
+function chips(a){return '<div class="chips">'+(a||[]).map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div>'}
+function st(s){return '<span class="st '+esc(s)+'">'+esc(String(s).replace('_',' '))+'</span>'}
+function pad(n){return ('0'+n).slice(-2)}
+var N=[['','01','Home'],['archive','02','Learning Archive'],['projects','03','Case Studies'],['portfolio','04','Portfolio'],['techxp','05','TechXP'],['contact','06','Contact']];
+var menu=document.getElementById('menu');
+document.getElementById('foot').innerHTML='<p class="tag">END OF ARCHIVE · FILE ∞</p><p class="sig">'+esc(P.name)+'</p><p class="mono">'+esc(P.course)+' · '+esc(P.year)+' — Web Systems and Technologies, academic compilation</p><p class="mono flinks">'+N.map(function(n){return '<a href="#/'+n[0]+'">'+n[1]+' '+n[2]+'</a>'}).join('')+(url(P.github)?'<a href="'+esc(P.github)+'" target="_blank" rel="noopener noreferrer">GitHub ↗</a>':'')+(P.email?'<a href="mailto:'+esc(P.email)+'">Email</a>':'')+'</p><p class="mono dim">© '+new Date().getFullYear()+' '+esc(P.name)+'. All rights reserved. Case study source repositories are private.</p>';
+function pf(x,c){return '<a class="pf '+c+'" href="#/project/'+x.num+'"><span class="num">'+pad(x.num)+'</span><span><span class="tag">Project file</span><h3>'+esc(x.title)+'</h3><span>'+esc((x.overview||'').slice(0,140))+'</span><br><span class="mono" style="font-size:12px;color:var(--gr)">'+esc((x.technologies||[]).join(', '))+'</span></span>'+(c==='ledger-i'?'<span class="badge">Private repo</span>':'')+'</a>'}
+var R={
+home:function(){var acts=0;D.weeks.forEach(function(w){acts+=w.activities.length});var rp=D.projects.filter(function(x){return url(x.repoUrl)}).length;
+return '<section class="wrap"><p class="tag"><b>FILE 000</b> / Introduction</p><h1>The Digital Lab <em>Archive</em></h1><p class="lead">'+esc(P.name)+'<br><span class="mono">'+esc(P.course)+' · '+esc(P.year)+'</span></p><p style="max-width:56ch">'+esc(P.tagline)+' This archive compiles my Web Systems and Technologies work: weekly hands-on activities, case study project files, a personal portfolio and TechXP participation, kept as an indexed developer journal.</p><div class="term"><b>$</b> archive --status<br>weeks_required .... 18<br>case_studies ...... 5 (private repos)<br>portfolio ......... 1<br>techxp ............ open<br><b>$</b> _</div><div class="ov"><div><strong>18</strong><span>Weeks of hands-on activities</span><small>REQUIRED · '+acts+' activities logged</small></div><div><strong>5</strong><span>Case Study Projects</span><small>REQUIRED · '+rp+'/5 repo links added</small></div><div><strong>1</strong><span>Personal Portfolio</span><small>REQUIRED · <a href="#/portfolio">view</a></small></div><div><strong>XP</strong><span>TechXP activities and participation</span><small>'+D.techxp.length+' entries logged</small></div></div></section>'},
+archive:function(){return '<section class="wrap"><p class="tag"><b>FILE 01</b> / LearnITWork</p><h1>Learning <em>Archive</em></h1><p class="lead">Weeks 01–18, indexed. Open a week to see its activities, evidence and links.</p><div class="tl" style="margin-top:36px">'+D.weeks.map(function(w){var l=w.activities;return '<a class="row" href="#/week/'+w.n+'"><span class="n">'+pad(w.n)+'</span><span>'+esc(w.title)+'<small>'+l.length+' activit'+(l.length===1?'y':'ies')+'</small></span>'+st(w.status)+'</a>'+(l.length?'<div class="sub">'+l.map(function(a){return '<a href="#/activity/'+esc(a.id)+'">└ '+esc(a.title)+'</a>'}).join('')+'</div>':'')}).join('')+'</div></section>'},
+week:function(n){var w=D.weeks.filter(function(x){return x.n==n})[0];if(!w)return null;
+return '<section class="wrap"><p class="tag"><a href="#/archive">← Learning Archive</a> / Week '+pad(n)+'</p><h1><span style="color:var(--or)">'+pad(n)+'</span> '+esc(w.title)+'</h1>'+st(w.status)+'<p style="max-width:60ch;margin-top:18px">'+esc(w.summary||'[Week summary pending]')+'</p><h2 style="margin-top:40px">Activities</h2><div class="tl">'+(w.activities.length?w.activities.map(function(a){return '<a class="row" href="#/activity/'+esc(a.id)+'"><span class="n">#'+esc(a.id)+'</span><span>'+esc(a.title)+'</span>'+st(a.status)+'</a>'}).join(''):'<div class="row"><span></span><span class="pend">No activities logged for this week yet.</span></div>')+'</div><div class="nav2">'+(n>1?'<a href="#/week/'+(n-1)+'">← Week '+pad(n-1)+'</a>':'<span></span>')+(n<18?'<a href="#/week/'+(n+1)+'">Week '+pad(n+1)+' →</a>':'')+'</div></section>'},
+activity:function(id){var a,w;D.weeks.forEach(function(x){x.activities.forEach(function(y){if(y.id===id){a=y;w=x}})});if(!a)return null;
+return '<section class="wrap"><p class="tag"><a href="#/week/'+w.n+'">← Week '+pad(w.n)+'</a> / Activity #'+esc(a.id)+'</p><h1>'+esc(a.title)+'</h1>'+st(a.status)+'<div class="split"><div><h2>Description</h2><p>'+esc(a.description||'[Description pending]')+'</p><p>'+ext(a.repo,'Project / repository')+'</p></div><div><h2>Evidence</h2>'+pic(a.evidence,a.title)+'</div></div></section>'},
+projects:function(){var p=D.projects;return '<section class="wrap"><p class="tag"><b>FILE 02</b> / TechXP case studies</p><h1>Project <em>Files</em></h1><p class="lead">Five case studies, each with its own private GitHub repository. <a class="ln" href="#/repos">Repository directory →</a></p><div style="margin-top:40px">'+pf(p[0],'f1')+'<div class="pair">'+pf(p[1],'f2')+pf(p[2],'f2')+'</div><div class="ledger">'+pf(p[3],'ledger-i')+pf(p[4],'ledger-i')+'</div></div></section>'},
+project:function(n){var x=D.projects.filter(function(y){return y.num==n})[0];if(!x)return null;
+return '<section class="wrap"><p class="tag"><a href="#/projects">← Project Files</a> / File '+pad(x.num)+'</p><h1><span style="color:var(--or)">'+pad(x.num)+'</span> '+esc(x.title)+'</h1><span class="badge">Private repository</span><div class="split"><div><h2>Overview</h2><p>'+esc(x.overview)+'</p><h2>Problem statement</h2><p>'+esc(x.problem)+'</p><h2>Objectives</h2>'+ul(x.objectives)+'</div><div><h2>Screenshot</h2>'+pic(x.screenshot,x.title)+'<h2 style="margin-top:28px">Technologies</h2>'+chips(x.technologies)+'<h2>Features</h2>'+ul(x.features)+'</div></div><p class="mono">Documentation: '+ext(x.docs,'Open documentation')+'<br>Repository <b>'+esc(x.repoName)+'</b>: '+ext(x.repoUrl,'GitHub (private, instructor access)')+'</p></section>'},
+repos:function(){return '<section class="wrap"><p class="tag"><b>FILE 02.1</b> / GitHub directory</p><h1>Repository <em>Directory</em></h1><p class="lead">All five case study repositories are private. Source code is shared only with the instructor.</p><table class="dir"><thead><tr><th>Repository</th><th>Case study</th><th>Technologies</th><th>Visibility</th><th>Link</th></tr></thead><tbody>'+D.projects.map(function(x){return '<tr><td class="mono">'+esc(x.repoName)+'</td><td><a href="#/project/'+x.num+'">'+pad(x.num)+' '+esc(x.title)+'</a></td><td>'+esc((x.technologies||[]).join(', '))+'</td><td><span class="badge">Private</span></td><td>'+ext(x.repoUrl,'GitHub')+'</td></tr>'}).join('')+'</tbody></table><div class="box"><h3>Granting the instructor access (GitHub collaborator)</h3><ol><li>Open the private repository on GitHub and go to <b>Settings → Collaborators</b>.</li><li>Click <b>Add people</b> and enter the instructor’s GitHub username or email.</li><li>Send the invitation (read access is enough for grading).</li><li>The instructor accepts it from email or GitHub notifications.</li><li>Repeat for all five repositories and keep each one <b>Private</b>.</li></ol><p class="mono pend">Repository links open for collaborators only; everyone else sees a GitHub 404.</p></div></section>'},
+portfolio:function(){var t=sortTx().slice(0,3);return '<section class="wrap"><p class="tag"><b>FILE 03</b> / About the developer</p><div class="split" style="align-items:center"><div><h1>'+esc(P.name)+'</h1><p class="quote">'+esc(P.tagline)+'</p><p class="mono">'+esc(P.course)+' · '+esc(P.year)+'</p></div><div class="photo">'+pic(P.photo,'Profile picture')+'</div></div><div class="split"><div><h2>About me</h2><p>'+esc(P.about)+'</p><h2>Accomplishments</h2>'+ul(P.accomplishments)+'</div><div><h2>Skills</h2>'+chips(P.skills)+'<h2>Languages</h2>'+chips(P.languages)+'<h2>Tools</h2>'+chips(P.tools)+'</div></div><h2>Project showcase</h2><div class="tl">'+D.projects.map(function(x){return '<a class="row" href="#/project/'+x.num+'"><span class="n">'+pad(x.num)+'</span><span>'+esc(x.title)+'<small>'+esc((x.technologies||[]).join(', '))+'</small></span><span class="badge">Private</span></a>'}).join('')+'</div><h2 style="margin-top:40px">TechXP participation</h2>'+t.map(function(x){return '<p>• '+esc(x.title)+' <span class="mono pend">'+esc(x.date)+'</span></p>'}).join('')+'<p class="mono" style="margin-top:30px">GitHub: '+ext(P.github,'Profile')+' · LinkedIn: '+ext(P.linkedin,'Profile')+' · Facebook: '+ext(P.facebook,'Profile')+'</p></section>'},
+techxp:function(){return '<section class="wrap"><p class="tag"><b>FILE 04</b> / Activities and participation</p><h1>Tech<em>XP</em></h1><p class="lead">Activities, completed tasks and event participation in chronological order.</p><div class="tl" style="margin-top:36px">'+sortTx().map(function(x){return '<div class="row"><span class="n">'+(x.date?esc(new Date(x.date+'T00:00:00').toLocaleDateString('en',{month:'short',day:'2-digit'})):'TBD')+'</span><div><span class="tag">'+esc(x.kind)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.description)+'</p>'+(url(x.link)?'<p>'+ext(x.link,'Related project')+'</p>':'')+'</div><div style="width:200px">'+pic(x.evidence,x.title)+'</div></div>'}).join('')+'</div></section>'},
+contact:function(){return '<section class="wrap"><p class="tag"><b>FILE 05</b> / Contact</p><h1>Get in <em>touch</em></h1><div class="ov"><div><strong>@</strong><span>'+(P.email?'<a class="ln" href="mailto:'+esc(P.email)+'">'+esc(P.email)+'</a>':'<span class="pend">Email pending</span>')+'</span><small>EMAIL</small></div><div><strong>GH</strong><span>'+ext(P.github,'GitHub profile')+'</span><small>GITHUB</small></div><div><strong>in</strong><span>'+ext(P.linkedin,'LinkedIn')+'</span><small>SOCIAL</small></div><div><strong>fb</strong><span>'+ext(P.facebook,'Facebook')+'</span><small>SOCIAL</small></div></div></section>'}};
+function sortTx(){return D.techxp.slice().sort(function(a,b){return (a.date||'9999')<(b.date||'9999')?-1:1})}
+var ACT={week:'archive',activity:'archive',project:'projects',repos:'projects'},TT={'':'Home',archive:'Learning Archive',projects:'Case Studies',portfolio:'Portfolio',techxp:'TechXP',contact:'Contact',repos:'Repositories',week:'Week',activity:'Activity',project:'Project'};
+function route(){var p=location.hash.replace(/^#\/?/,'').split('/'),r=p[0]||'',h=null;
+if(r==='')h=R.home();else if(R[r]&&r!=='home')h=R[r](decodeURIComponent(p[1]||''));
+if(h===null||h===undefined)h='<section class="wrap"><h1>Not <em>found</em></h1><p><a class="ln" href="#/">← Back to the archive</a></p></section>';
+V.innerHTML=h;var a=ACT[r]||r;
+menu.innerHTML=N.map(function(n){var on=n[0]===a;return '<a href="#/'+n[0]+'"'+(on?' class="on" aria-current="page"':'')+'><i>'+n[1]+'</i>'+n[2]+'</a>'}).join('');
+menu.classList.remove('open');b.setAttribute('aria-expanded','false');document.title=(TT[r]||'')+' · The Digital Lab Archive';window.scrollTo(0,0)}
+var b=document.querySelector('.burger');b.addEventListener('click',function(){b.setAttribute('aria-expanded',menu.classList.toggle('open'))});
+addEventListener('hashchange',route);route();})();
+</script></body></html>
